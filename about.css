@@ -1,0 +1,110 @@
+body{
+    margin:0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #f3e8ff, #fde2ff);
+    
+}
+
+
+nav{
+    background-color:white;
+    padding:20px;
+    text-align:center;
+}
+
+nav a{
+    text-decoration:none;
+    margin:20px;
+    color:#7b2cbf;
+    font-weight:bold;
+    font-size:18px;
+    position:relative;
+}
+
+
+nav a::after{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#c77dff;
+    left:0;
+    bottom:-5px;
+    transition:0.3s;
+}
+
+nav a:hover::after{
+    width:100%;
+}
+
+.about-academic{
+display:flex;
+justify-content:space-between;
+align-items:flex-start;
+padding:80px 120px;
+gap:80px;
+}
+
+
+
+.about-section{
+width:45%;
+}
+
+.about-section h2{
+color:#6a1bb3;
+font-size:36px;
+margin-bottom:20px;
+}
+
+.about-section p{
+font-size:17px;
+line-height:1.7;
+margin-bottom:20px;
+color:#333;
+}
+
+
+
+.academic-section{
+width:45%;
+}
+
+.academic-section h2{
+text-align:left;
+font-size:34px;
+margin-bottom:40px;
+}
+
+
+.timeline{
+border-left:4px solid #8e44ec;
+padding-left:30px;
+display:flex;
+flex-direction:column;
+gap:30px;
+}
+
+.timeline-item{
+background:white;
+padding:25px;
+border-radius:12px;
+box-shadow:0 6px 15px rgba(0,0,0,0.1);
+position:relative;
+}
+
+.timeline-item::before{
+content:"";
+position:absolute;
+left:-42px;
+top:25px;
+width:18px;
+height:18px;
+background:#8e44ec;
+border-radius:50%;
+}
+
+.timeline-item h3{
+color:#6a1bb3;
+margin-bottom:10px;
+}

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Profile - Home</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Georgia, serif;
+    background-color:#f8ede3;
+}
+
+nav{
+    padding:15px;
+    text-align:left;
+}
+
+nav a{
+    text-decoration:none;
+    margin:20px;
+    color:#6d6875;
+    font-weight:bold;
+    font-size: 16PX;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+}
+nav a::after{
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background-color: #ff8fab;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s ease;
+}
+
+
+.container{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    padding:60px;
+}
+
+.text{
+    width:40%;
+}
+
+.text h1{
+    font-size:80px;
+    color:#6d6875;
+}
+
+.text p{
+    font-size:28px;
+    color:#555;
+}
+
+.image-box{
+    width:300px;
+    height:350px;
+    background-color:#ffcad4;
+    border-radius:20px;
+    text-align:center;
+
+}
+
+button{
+    padding:10px 20px;
+    background-color:#ff8fab;
+    border:none;
+    color:white;
+    border-radius:20px;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="index.html">HOME</a>
+<a href="academic.html">ACADEMIC DETAILS</a>
+<a href="skills.html">SKILLS</a>
+<a href="gallery.html">GALLERY</a>
+<a href="contact.html">CONTACT ME</a>
+</nav>
+
+<div class="container">
+<div class="text">
+<h1>Hello, I'm Ridhima</h1>
+<p>Welcome to my personal profile website. This space reflects my personality, creativity and academic journey.</p>
+<button>Know More</button>
+</div>
+
+<div class="image-box">
+</div>
+</div>
+
+</body>
+</html>
