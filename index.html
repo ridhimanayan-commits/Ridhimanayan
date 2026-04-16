@@ -1,34 +1,50 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>My Profile - Home</title>
-<link rel="stylesheet" href="portfolio.css">
-<link rel="icon" type="logo" href="Ricon.jpg">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ridhima Nayan | Portfolio</title>
+    <link rel="stylesheet" href="master.css">
+    <link rel="icon" type="image/jpg" href="Ricon.jpg">
 </head>
-
 <body>
 
-<nav>
-<a href="index.html">HOME</a>
-<a href="About.html">ABOUT ME</a>
-<a href="skills.html">SKILLS</a>
-<a href="gallery.html">GALLERY</a>
-<a href="contact.html">CONTACT ME</a>
-</nav>
+    <nav>
+        <div class="nav-content">
+            <div class="logo">RIDHIMA NAYAN</div>
+            <div class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="About.html">About</a>
+                <a href="skills.html">Skills</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </nav>
 
-<div class="container">
-<div class="text">
-<h1>Hello, I'm Ridhima</h1>
-<p>Welcome to my personal profile website. This page reflects my creativity and journey.</p>
-<a href="About.html">
-<button>Explore More</button>
-</a>
+    <main>
+        <section class="hero-section" style="padding-top: 10rem;">
+            <div class="hero-container" style="display: flex; align-items: center; gap: 4rem; min-height: 80vh; flex-wrap: wrap;">
+                <div class="hero-text animate-up" style="flex: 1; min-width: 300px;">
+                    <span style="letter-spacing: 5px; text-transform: uppercase; font-size: 0.8rem; font-weight: 700; color: var(--accent-color);">Portfolio 2026</span>
+                    <h1 style="font-size: 5rem; margin: 1rem 0 2rem; letter-spacing: -2px;">Hello, I'm <br> Ridhima Nayan</h1>
+                    <p style="font-size: 1.25rem; margin-bottom: 3rem; max-width: 500px; color: #555;">
+                        A fashion-forward creative exploring the intersection of design, visual communication, and digital experiences.
+                    </p>
+                    <a href="About.html" class="btn btn-primary">Discover the Journey</a>
+                </div>
+                
+                <div class="hero-image animate-up" style="flex: 1; position: relative; animation-delay: 0.2s; min-width: 400px;">
+                    <div style="background: var(--secondary-color); width: 85%; height: 500px; position: absolute; top: 40px; right: -20px; z-index: -1;"></div>
+                    <img src="profile picture.jpg" alt="Ridhima Nayan" style="width: 100%; max-height: 600px; object-fit: cover; border: 1px solid var(--border-color);">
+                </div>
+            </div>
+        </section>
+    </main>
 
-</div>
-
-<div class="hero-image">
-    <img src="profile picture.jpg" alt="Ridhima">
-</div>
+    <footer style="text-align: center; padding: 4rem 2rem; background: var(--secondary-color); font-size: 0.9rem; margin-top: 4rem;">
+        <p>&copy; 2026 Ridhima Nayan. All rights reserved.</p>
+    </footer>
 
 </body>
 </html>

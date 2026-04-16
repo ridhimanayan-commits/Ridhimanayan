@@ -1,65 +1,102 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Academic Details</title>
-<link rel="stylesheet" href="portfolio.css">
-<link rel="icon" type="logo" href="Ricon.jpg">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Ridhima Nayan</title>
+    <link rel="stylesheet" href="master.css">
+    <link rel="icon" type="image/jpg" href="Ricon.jpg">
 </head>
-
 <body>
+
     <nav>
-<a href="index.html">HOME</a>
-<a href="About.html">ABOUT ME</a>
-<a href="skills.html">SKILLS</a>
-<a href="gallery.html">GALLERY</a>
-<a href="contact.html">CONTACT ME</a>
-</nav>
-
-<div class="contact-container">
-
-    <div class="contact-form">
-
-        <label>Your Name</label>
-        <input type="text" placeholder="Full Name">
-
-        <label>Your Email</label>
-        <input type="email" placeholder="Email Address">
-
-        <label>Subject</label>
-        <input type="text" placeholder="Subject">
-
-        <label>Your Message</label>
-        <textarea rows="5" placeholder="Message"></textarea>
-
-        <button>Send Message</button>
-
-    </div>
-
-
- 
-    <div class="contact-info">
-    
-        <h1>Get In Touch</h1>
-        <p>
-            You can contact me for collaborations, academic projects,
-            or professional opportunities.
-        </p>
-
-        <div class="info-box">
-            <p><strong>Call me:</strong> +91 12345 67890</p>
-            <p><strong>Email me:</strong> ridhima@email.com</p>
-            <p><strong>Website:</strong> www.myportfolio.com</p>
-            <p><strong>Address:</strong> Bhubaneswar, Odisha</p>
+        <div class="nav-content">
+            <div class="logo">RIDHIMA NAYAN</div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="About.html">About</a>
+                <a href="skills.html">Skills</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html" class="active">Contact</a>
+            </div>
         </div>
+    </nav>
 
-        <div class="social-icons">
-            <span>🌐</span>
-            <span>📧</span>
-            <span>📱</span>
-            <span>📍</span>
-        </div>
+    <main>
+        <section class="contact-page" style="padding-top: 10rem;">
+            <header style="max-width: 800px; margin: 0 auto 6rem; text-align: center;">
+                <span style="letter-spacing: 5px; text-transform: uppercase; font-size: 0.8rem; font-weight: 700; color: var(--accent-color);">Inquiry</span>
+                <h1 class="section-title">Let's Connect</h1>
+                <p style="font-size: 1.1rem; color: #666; max-width: 600px; margin: 0 auto;">
+                    Available for collaborations, academic projects, and professional inquiries in fashion communication and digital design.
+                </p>
+            </header>
 
-    </div>
+            <div class="contact-grid" style="display: grid; grid-template-columns: 1fr 1.5fr; gap: 8rem; align-items: start;">
+                
+                <!-- CONTACT INFO -->
+                <div class="contact-info animate-up">
+                    <h2 style="font-size: 2.5rem; margin-bottom: 3rem;">Get in Touch</h2>
+                    
+                    <div style="display: flex; flex-direction: column; gap: 3rem;">
+                        <div class="info-block">
+                            <span style="text-transform: uppercase; font-size: 0.75rem; letter-spacing: 2px; color: #999;">Email</span>
+                            <p style="font-size: 1.25rem; font-family: var(--font-heading); margin-top: 0.5rem;">ridhima@email.com</p>
+                        </div>
+                        
+                        <div class="info-block">
+                            <span style="text-transform: uppercase; font-size: 0.75rem; letter-spacing: 2px; color: #999;">Phone</span>
+                            <p style="font-size: 1.25rem; font-family: var(--font-heading); margin-top: 0.5rem;">+91 12345 67890</p>
+                        </div>
 
-</div>
+                        <div class="info-block">
+                            <span style="text-transform: uppercase; font-size: 0.75rem; letter-spacing: 2px; color: #999;">Studio</span>
+                            <p style="font-size: 1.25rem; font-family: var(--font-heading); margin-top: 0.5rem;">Bhubaneswar, Odisha</p>
+                        </div>
+                    </div>
+
+                    <div class="social-links" style="margin-top: 4rem; display: flex; gap: 2rem; font-size: 1.5rem;">
+                         <a href="#" style="color: var(--accent-color);">🌐</a>
+                         <a href="#" style="color: var(--accent-color);">📧</a>
+                         <a href="#" style="color: var(--accent-color);">📱</a>
+                    </div>
+                </div>
+
+                <!-- FORM -->
+                <div class="contact-form-container animate-up" style="animation-delay: 0.2s;">
+                    <form style="display: flex; flex-direction: column; gap: 3rem;">
+                        <div class="form-group" style="display: flex; flex-direction: column; gap: 1rem;">
+                            <label style="text-transform: uppercase; font-size: 0.75rem; letter-spacing: 2px; font-weight: 700;">Full Name</label>
+                            <input type="text" placeholder="Enter your name" style="border: none; border-bottom: 1px solid var(--border-color); padding: 1rem 0; background: transparent; font-family: var(--font-body); outline: none; transition: var(--transition);">
+                        </div>
+
+                        <div class="form-group" style="display: flex; flex-direction: column; gap: 1rem;">
+                            <label style="text-transform: uppercase; font-size: 0.75rem; letter-spacing: 2px; font-weight: 700;">Email Address</label>
+                            <input type="email" placeholder="example@domain.com" style="border: none; border-bottom: 1px solid var(--border-color); padding: 1rem 0; background: transparent; font-family: var(--font-body); outline: none; transition: var(--transition);">
+                        </div>
+
+                        <div class="form-group" style="display: flex; flex-direction: column; gap: 1rem;">
+                            <label style="text-transform: uppercase; font-size: 0.75rem; letter-spacing: 2px; font-weight: 700;">Message</label>
+                            <textarea rows="4" placeholder="How can I help you?" style="border: none; border-bottom: 1px solid var(--border-color); padding: 1rem 0; background: transparent; font-family: var(--font-body); outline: none; transition: var(--transition); resize: none;"></textarea>
+                        </div>
+
+                        <button type="button" class="btn btn-primary" style="width: 100%;">Send Inquiry</button>
+                    </form>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer style="text-align: center; padding: 4rem 2rem; background: var(--secondary-color); font-size: 0.9rem; margin-top: 4rem;">
+        <p>&copy; 2026 Ridhima Nayan. All rights reserved.</p>
+    </footer>
+
+    <style>
+        input:focus, textarea:focus {
+            border-bottom-color: var(--accent-color) !important;
+        }
+    </style>
+
 </body>
+</html>
